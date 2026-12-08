@@ -1,0 +1,14 @@
+{
+  "n_queries": 4000,
+  "pos_purity_t50": 0.9839,
+  "pos_purity_t90": 1.0,
+  "n_pos_t50": 1370,
+  "n_pos_t90": 670,
+  "neg_purity_t0": 0.867,
+  "neg_purity_t50": 0.7364,
+  "neg_purity_t90": 0.5013,
+  "false_nm_native": 112,
+  "false_nm_gate_t50": 228,
+  "false_nm_gate_t90": 1056,
+  "overlap_inverted": 197
+}
